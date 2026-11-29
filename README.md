@@ -1,122 +1,200 @@
-# Hi, I'm Muhammad Fahad 👋
+# 👨‍💻 Muhammad Fahad | Cybersecurity Enthusiast
 
-### Cybersecurity Student | Aspiring Penetration Tester | Security Researcher
+<div align="center">
 
-I'm a Computer Science student specializing in **Cybersecurity**, passionate about understanding how systems work, identifying vulnerabilities, and improving security through practical hands-on experience.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Cybersecurity+Student;Aspiring+Penetration+Tester;Offensive+Security+Enthusiast;Network+Security+Researcher;Always+Learning.+Always+Securing." alt="Typing SVG" />
 
-My primary interest is in **Offensive Security and Penetration Testing**, while continuously developing my knowledge of defensive security, network security, and digital forensics.
+<img src="https://komarev.com/ghpvc/?username=CHIEFx0&label=PROFILE+VIEWS&color=00f7ff&style=for-the-badge" alt="Profile Views" />
 
-- 🔐 Currently learning and practicing Penetration Testing.
-- 🕵️ Interested in Vulnerability Assessment, Reconnaissance, and Web Application Security.
-- 🛡️ Exploring Network Security, IDS/IPS, and Security Monitoring.
-- 💻 Building practical cybersecurity tools and projects.
-- 📚 Always learning through CTFs, labs, research, and hands-on experimentation.
+</div>
 
 ---
 
-## 🛠️ Technical Skills & Tools
+## `whoami`
 
-**Programming & Scripting**
-- Python
-- C++
-- Bash
+```bash
+┌──(fahad㉿kali)-[~]
+└─$ whoami
 
-**Offensive Security**
-- Kali Linux
-- Nmap
-- Burp Suite
-- Gobuster
-- Metasploit Framework
-- OWASP ZAP
-- OSINT & Reconnaissance
+Muhammad Fahad
+Cybersecurity Student | Aspiring Penetration Tester
+```
 
-**Defensive Security & Monitoring**
-- Snort IDS
-- Wazuh SIEM
-- Wireshark
-- Network Traffic Analysis
-- Security Event Monitoring
+I'm a Computer Science student specializing in **Cybersecurity**, passionate about offensive security, penetration testing, network security, and vulnerability research.
 
-**Operating Systems & Networking**
-- Linux Administration
-- Windows
-- TCP/IP Networking
-- Network Protocols
-- Virtualization (VMware / VirtualBox)
+I enjoy exploring how systems work, identifying security weaknesses, and developing practical solutions through hands-on labs and projects.
 
-**Other Tools**
-- Git & GitHub
-- MySQL
-- Scapy
-- FTK Imager
+- 🔴 Primary Interest: Offensive Security & Penetration Testing
+- 🔵 Secondary Interest: Defensive Security & Threat Detection
+- 🌐 Focus: Web Security, Network Security & Reconnaissance
+- 🐧 Daily Lab Environment: Kali Linux
+- 🎯 Goal: Become a Professional Penetration Tester and Red Team Operator.
 
 ---
 
-## 🚀 Projects
+## ⚡ Technical Arsenal
 
-### 🔹 PacketEye – Network Packet Analyzer
-A Python-based network analysis tool designed to capture, inspect, and analyze network traffic.
+<div align="center">
 
-- Packet capturing and protocol analysis.
-- HTTP and DNS packet parsing.
-- Protocol filtering.
-- GUI-based packet statistics and monitoring.
+### Programming & Scripting
 
-### 🔹 WireSight – Network Intrusion Detection System
-An ongoing cybersecurity research and development project focused on network intrusion detection and security monitoring.
+<img src="https://skillicons.dev/icons?i=python,cpp,bash" />
 
-- Network traffic monitoring.
-- Intrusion detection using Snort.
-- Security alert analysis.
-- Exploring ways to improve alert prioritization and reduce alert fatigue.
+### Operating Systems & Platforms
 
-### 🔹 Network Security Monitoring Lab
-A practical security lab integrating Wazuh and Snort for network monitoring and intrusion detection.
+<img src="https://skillicons.dev/icons?i=linux,kali,windows,ubuntu" />
 
-- Wazuh SIEM deployment.
-- Snort IDS configuration.
-- Security event monitoring.
-- Testing and analyzing generated security alerts.
+### Security Tools
 
----
+<img src="https://img.shields.io/badge/Nmap-1679A7?style=for-the-badge&logo=linux&logoColor=white" />
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/Snort-FF0000?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Wazuh-4B65A8?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Gobuster-222222?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Scapy-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
-## 🏅 Certifications & Training
+### Other Technologies
 
-- Certified Cybersecurity Entry-level Professional (CCEP) – Red Team Leaders
-- Certified Red Team Professional Operator (CRPO) – GCA
-- Certified Practical Penetration Specialist (CPPS) – Hack and Fix
-- Certified Network Security Practitioner (CNSP) – SecOps Group
-- Cisco Networking Academy – Ethical Hacker
-- TryHackMe – Advent of Cyber 2025
+<img src="https://skillicons.dev/icons?i=git,github,mysql,vscode,docker" />
+
+</div>
 
 ---
 
-## 🎯 Current Learning Goals
+## 🚀 Featured Projects
 
-- Web Application Penetration Testing
-- Advanced Network Enumeration
-- Linux Privilege Escalation
-- Vulnerability Research
-- Active Directory Security
-- Red Team Operations
-- Security Monitoring and Threat Detection
+<table>
+<tr>
+<td width="50%">
+
+### 🔍 PacketEye
+
+**Python Network Packet Analyzer**
+
+- Network packet capturing
+- HTTP/DNS parsing
+- Protocol filtering
+- GUI-based statistics
+
+</td>
+<td width="50%">
+
+### 🛡️ WireSight
+
+**Network Intrusion Detection System**
+
+- Network traffic monitoring
+- Snort-based intrusion detection
+- Security alert analysis
+- Alert prioritization research
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📡 Network Security Monitoring
+
+**Wazuh + Snort Lab**
+
+- SIEM deployment
+- IDS configuration
+- Security event monitoring
+- Attack detection experiments
+
+</td>
+<td width="50%">
+
+### 🕵️ Security Research & Labs
+
+**Hands-on Cybersecurity Practice**
+
+- Web application testing
+- Reconnaissance and enumeration
+- Linux security labs
+- CTF challenges
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+## 🏆 Certifications & Achievements
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CHIEFx0&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CHIEFx0&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 🌐 Connect With Me
-
-- 💼 LinkedIn: [Muhammad Fahad](https://www.linkedin.com/in/fahad-paracha-196257335/)
-- 🐙 GitHub: [CHIEFx0](https://github.com/CHIEFx0)
+| Certification | Organization |
+|---|---|
+| CCEP | Red Team Leaders |
+| CRPO | GCA |
+| CPPS | Hack and Fix |
+| CNSP | SecOps Group |
+| Cisco Ethical Hacker | Cisco Networking Academy |
+| Advent of Cyber 2025 | TryHackMe |
 
 ---
 
-*"The more you understand how systems work, the better you become at securing them."*
+## 📊 GitHub Analytics
 
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=CHIEFx0&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CHIEFx0&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=CHIEFx0&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/CHIEFx0/CHIEFx0/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+
+</div>
+
+---
+
+## 🎯 Currently Exploring
+
+```text
+[+] Web Application Penetration Testing
+[+] Advanced Network Enumeration
+[+] Linux Privilege Escalation
+[+] Active Directory Security
+[+] Vulnerability Research
+[+] Red Team Operations
+[+] Network Intrusion Detection
+```
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/fahad-paracha-196257335/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/CHIEFx0">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚔️ Think Like an Attacker. Build Like a Defender.
+
+*"Learning by breaking, understanding by building, securing by thinking."*
+
+</div>
